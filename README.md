@@ -1,3 +1,5 @@
+
+
 # Better AI Agent for n8n
 
 An improved AI Agent node for n8n that provides better memory management, modern AI SDK integration and a webhook option to push intermediate messages as they happen.
@@ -116,7 +118,7 @@ Uses modern patterns from Vercel AI SDK:
 
 ```bash
 git clone <repository>
-cd better-ai-agent
+cd n8n-nodes-better-ai-agent
 npm install
 npm run build
 ```
@@ -163,4 +165,4 @@ MIT License - see LICENSE file for details.
 
 - Create an issue for bugs or feature requests
 - Join the n8n community for general support
-- Check the documentation for detailed usage examples 
+- Check the documentation for detailed usage examples
